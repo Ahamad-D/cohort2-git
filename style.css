@@ -1,3 +1,9 @@
 button {
-  color: green;
+  color: darkmagenta;
+  font-size: 16px;
+  padding: 10px 20px;
+  background-color: rgb rgb(18, 192, 18)
+}
+h1 {
+  color: blue;
 }
